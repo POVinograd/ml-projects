@@ -5,7 +5,7 @@
 - **Соревнование:** [Predicting Employee Attrition](https://www.kaggle.com/competitions/playground-series-s6e12)
 - **Метрика:** ROC AUC
 - **Данные:** синтетические, около 700 тыс. объектов в train; 20 числовых и 7 категориальных признаков, пропусков нет
-- **Ноутбук:** [s6e12_employee_attrition.ipynb](s6e12_employee_attrition.ipynb)
+- **Ноутбук:** [s6e12_predicting_employee_attrition.ipynb](s6e12_predicting_employee_attrition.ipynb)
 
 ## EDA
 
